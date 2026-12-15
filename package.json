@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "python3 -m http.server 8080 --directory site",
-    "start": "python3 -m http.server 8080 --directory site",
-    "preview": "python3 -m http.server 8080 --directory site",
-    "dev:serve": "npx --yes serve site -l 8080"
+    "dev": "npx --yes serve site -l 8080",
+    "start": "npx --yes serve site -l 8080",
+    "preview": "npx --yes serve site -l 8080",
+    "dev:python": "python3 -m http.server 8080 --directory site"
   }
 }
